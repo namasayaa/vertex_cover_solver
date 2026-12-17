@@ -1,0 +1,41 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Write a fast Python 3.13 exact minimum vertex cover solver for up to 64 undirected graphs. Free to enter; top 3 least CPU time share $2.00 USDC.",
+    "origin": "typed",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": "codex keeps no system prompt in its session store (kilo.db); bundle declares gap rather than fabricating prompt"
+  },
+  "instructions": {
+    "status": "collected",
+    "why": "main.py is the entrypoint; no additional instruction files needed"
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "opencode",
+    "harness_version": "v26.13.1",
+    "provider": "opencode",
+    "model": "muse-spark-1.3",
+    "reasoning_effort": "default",
+    "notes": "Minimum vertex cover solver for Make.fun bounty u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd"
+  },
+  "context": [
+    {
+      "name": "LICENSE",
+      "sha256": "placeholder",
+      "bytes": 1104,
+      "role": "repo_file",
+      "kind": "license"
+    },
+    {
+      "name": "main.py",
+      "sha256": "placeholder",
+      "bytes": 5600,
+      "role": "repo_file",
+      "kind": "source_code"
+    }
+  ]
+}
