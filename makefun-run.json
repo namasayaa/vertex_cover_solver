@@ -1,7 +1,7 @@
 {
   "format": "makefun-run/1",
   "prompt": {
-    "text": "Write a fast Python 3.13 exact shortest-path solver for 64 grid mazes. Free to enter; top 3 least CPU time share $2.00 USDC.",
+    "text": "Write a fast Python 3.13 exact minimum vertex cover solver for up to 64 undirected graphs. Free to enter; top 3 least CPU time share $2.00 USDC.",
     "origin": "typed",
     "via": null
   },
@@ -20,7 +20,7 @@
     "provider": "opencode",
     "model": "muse-spark-1.3",
     "reasoning_effort": "default",
-    "notes": "Minimum vertex cover solver for Make.fun bounty u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142"
+    "notes": "Minimum vertex cover solver for Make.fun bounty u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd"
   },
   "context": [
     {
